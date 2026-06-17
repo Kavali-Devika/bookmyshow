@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" width="300" height="80">
+  <defs>
+    <style>
+      .bms-text { font-family: 'Arial Rounded MT Bold', 'Nunito', Arial, sans-serif; font-size: 52px; font-weight: 700; fill: #555555; }
+      .bms-my   { font-family: 'Arial Rounded MT Bold', 'Nunito', Arial, sans-serif; font-size: 52px; font-weight: 700; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <!-- "book" text -->
+  <text x="0" y="62" class="bms-text">book</text>
+
+  <!-- Red ticket/icon shape over "my" -->
+  <polygon
+    points="108,8 116,2 122,10 130,2 136,10 144,2 150,10 158,2 164,10 170,3 176,10 176,72 108,72"
+    fill="#cc0000"
+  />
+  <!-- Small notch at bottom of ticket -->
+  <polygon points="108,72 176,72 176,76 142,68 108,76" fill="#aa0000"/>
+
+  <!-- "my" text on red shape -->
+  <text x="110" y="62" class="bms-my">my</text>
+
+  <!-- "show" text -->
+  <text x="174" y="62" class="bms-text">show</text>
+</svg>
